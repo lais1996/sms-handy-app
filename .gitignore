@@ -1,0 +1,21 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse files
+.classpath
+.project
+.settings/
+
+# Build files
+build.fxbuild
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
